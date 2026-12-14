@@ -51,7 +51,8 @@ func main() {
 	// "github.com/joho/godotenv"
 	//
 	// go run main.go した階層の .env を読み込む。
-	// go build main.go はまだ試してない。
+	// go build xxxxxx/main.go の場合は go.mod が置いてある階層の .env を見にいく。
+	//
 	//
 	if err := godotenv.Load(); err != nil {
 		panic("Error loading .env file\n")
@@ -95,4 +96,7 @@ func main() {
 	// getenv("TEST")
 	// getenv("ECHO_HELLO")
 	// getenv("ERROR_TEST")
+
+	// $ source .env2
+	getenv("TEST2")
 }
